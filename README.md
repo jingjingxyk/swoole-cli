@@ -48,6 +48,7 @@ curl -fSL https://github.com/swoole/build-static-php/blob/main/setup-php-cli-run
 
 - [linux 版构建文档](docs/linux.md)
 - [macOS 版构建文档](docs/macOS.md)
+- [windows Native 版构建文档](docs/windows-native.md)
 - [windows Cygwin 版构建文档](docs/Cygwin.md)
 - [windows WSL 版构建文档](docs/wsl.md)
 - [php-cli 构建选项文档](docs/options.md)
