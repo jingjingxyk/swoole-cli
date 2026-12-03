@@ -21,7 +21,7 @@ if  exist "%__PROJECT__%\thirdparty\libssh2" rmdir /s /q "%__PROJECT__%\thirdpar
 mkdir "%__PROJECT__%\thirdparty\libssh2"
 
 7z.exe x -aoa -y  -o"%__PROJECT__%\thirdparty\libssh2"  %__PROJECT__%\pool\lib\libssh2-1.11.1.tar
-cd %__PROJECT__%\thirdparty\libssh2\libssh2-1.11.1\
+cd %__PROJECT__%\thirdparty\libssh2\libssh2-1.11.1
 
 dir
 
@@ -56,8 +56,12 @@ cmake .. ^
 
 cmake --build . --config Release --target install
 
+copy /Y "%__PROJECT__%\build\libssh2\lib\libssh2.lib" "%__PROJECT__%\build\libssh2\lib\ssh2.lib"
 
-type nul > "%__PROJECT__%\build\libssh2\.completed"
+if exist "%__PROJECT__%\build\libssh2\lib\libssh2.lib" (
+   type nul > "%__PROJECT__%\build\libssh2\.completed"
+)
+
 
 cd /d %__PROJECT__%
 goto :ok
