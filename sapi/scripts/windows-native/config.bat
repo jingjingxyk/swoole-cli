@@ -318,7 +318,6 @@ configure.bat ^
 --with-odbcver ^
 --enable-swoole-sqlite ^
 --enable-swoole-pgsql ^
---enable-swoole-ftp ^
 --enable-swoole-ssh2 ^
 --with-swoole-odbc ^
 --with-swoole-nghttp2-dir="%__PROJECT__%\build\libnghttp2" ^
