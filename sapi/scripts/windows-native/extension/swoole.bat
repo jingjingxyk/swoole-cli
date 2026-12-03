@@ -11,7 +11,7 @@ cd /d %__PROJECT__%
 
 cd /d %__PROJECT__%
 set "PHP_SRC=%cd%"
-cd /d %__PROJECT__%\var\native-build\
+cd /d %__PROJECT__%\var\native-build\swoole
 echo %cd%
 
 set /p SWOOLE_VERSION=<"%__PROJECT__%\sapi\SWOOLE-VERSION.conf"
