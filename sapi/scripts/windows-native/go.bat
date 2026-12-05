@@ -18,6 +18,5 @@ cmd /c var\native-build\php-sdk-binary-tools\phpsdk-starter.bat -c vs17 -a x64  
 
 
 
-
 cd /d %__PROJECT__%
 endlocal
