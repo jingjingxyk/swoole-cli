@@ -29,9 +29,9 @@ $p->cleanFile(__DIR__ . '/configure.backup');
 
 
 # PHP 默认版本
-$php_version = '8.4.28';
-$php_version_id = '804028';
-$php_version_tag = 'php-8.4.28';
+$php_version = '8.4.29';
+$php_version_id = '804029';
+$php_version_tag = 'php-8.4.29';
 
 if ($p->getInputOption('with-php-version')) {
     $subject = $p->getInputOption('with-php-version');
