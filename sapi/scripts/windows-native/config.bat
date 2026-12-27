@@ -324,7 +324,8 @@ configure.bat ^
 --enable-odbc ^
 --with-odbcver ^
 --enable-swoole-sqlite ^
-
+--enable-swoole-pgsql ^
+--with-swoole-odbc ^
 
 goto :skip_code
 
@@ -339,10 +340,9 @@ goto :skip_code
 
 :: need fix swoole config.w32
 
---enable-swoole-pgsql ^
+
 --enable-swoole-ftp ^
 --with-swoole-ssh2 ^
---with-swoole-odbc ^
 --with-pdo-sqlite ^
 --with-pdo-pgsql  ^
 --with-pdo-odbc
