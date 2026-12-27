@@ -12,6 +12,7 @@ echo %cd%
 :: nmake clean
 
 cd /d %__PROJECT__%\var\native-build
+if exist "swoole" rmdir /s /q swoole
 if exist "php-src" rmdir /s /q php-src
 dir
 endlocal
