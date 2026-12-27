@@ -325,7 +325,7 @@ configure.bat ^
 --with-odbcver ^
 --enable-swoole-sqlite ^
 --enable-swoole-pgsql ^
---with-swoole-odbc ^
+--enable-swoole-odbc ^
 
 goto :skip_code
 
