@@ -49,7 +49,6 @@ return function (Preprocessor $p) {
     $options[] = '--enable-swoole-thread';
     $options[] = '--enable-brotli';
     $options[] = '--enable-zstd';
-    $options[] = '--enable-swoole-stdext';
     $options[] = '--with-swoole-ssh2=' . $libssh2_prefix;
     $options[] = '--enable-swoole-ftp';
 
